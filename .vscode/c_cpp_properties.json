@@ -1,0 +1,28 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "D:/Program Files/mingw-w64/lib/gcc/mingw32/6.3.0/include/c++",
+                "D:/Program Files/mingw-w64/lib/gcc/mingw32/6.3.0/include/c++/mingw32",
+                "D:/Program Files/mingw-w64/lib/gcc/mingw32/6.3.0/include/c++/backward",
+                "D:/Program Files/mingw-w64/lib/gcc/mingw32/6.3.0/include-fixed",
+                "D:/Program Files/mingw-w64/lib/gcc/mingw32/6.3.0/../../../../include",
+                "D:/Program Files/mingw-w64/lib/gcc/mingw32/6.3.0/../../../../mingw32/include",
+                "D:/Program Files/mingw-w64/lib/gcc/mingw32/6.3.0/include"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "D:/Program Files/mingw-w64/bin/g++.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++11",
+            "intelliSenseMode": "windows-gcc-x64"
+
+        }
+    ],
+    "version": 4
+}

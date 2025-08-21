@@ -1,0 +1,9 @@
+{
+    "C_Cpp.errorSquiggles": "Disabled",
+    "files.associations": {
+        "iostream": "c",
+        "ostream": "c",
+        "iosfwd": "c",
+        "vector": "c"
+    }
+}
